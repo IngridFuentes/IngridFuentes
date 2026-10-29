@@ -1,6 +1,6 @@
 # Hi there, I'm Ingrid 👋
 
-I'm an enthusiastic software engineer passionate about creating robust and innovative solutions. With a strong foundation in frontend and backend technologies, I'm eager to contribute to exciting projects and continue expanding my skills.
+I'm a software engineer passionate about creating robust and innovative solutions. With a strong foundation in frontend and backend technologies, I'm eager to contribute to exciting projects and continue expanding my skills.
 
 ## 🔧 Technologies & Tools
 - Languages: JavaScript, TypeScript, Python
