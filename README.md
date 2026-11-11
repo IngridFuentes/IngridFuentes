@@ -1,24 +1,26 @@
 # Hi there, I'm Ingrid 👋
 
-I'm a software engineer passionate about creating robust and innovative solutions. With a strong foundation in frontend and backend technologies, I'm eager to contribute to exciting projects and continue expanding my skills.
+I’m a software engineer and cybersecurity student building secure, practical applications across the full stack. I’m focused on the intersection of AI and security, from offensive research to AppSec, and I’m always looking for projects where I can build, break, and improve things.
+Outside of work, I’m VP of WiCyS Career Changers, where I support career changers in cybersecurity and host tech events for the community.
 
 ## 🔧 Technologies & Tools
 - Languages: JavaScript, TypeScript, Python
-- Frontend: React, Next.js, Vite, HTML, CSS
+- Frontend: React, Next.js, HTML, CSS
 - Backend: Node.js, Express
 - Database & Cloud: PostgreSQL, Supabase, Firebase, Google Cloud Run, Firestore
 - Tools & Practices: Git, RESTful APIs, Vercel, Docker, Cloud Armor, reCAPTCHA Enterprise
 - Security: Burp Suite, Kali Linux, penetration testing
 
 ## 🔭 I’m currently building 
-A Marathon tracker application: A fullstack web application designed to offer users an enjoyable method for recording and visualizing their running activities on an interactive map.
+A security-focused AI agent that reviews code. It analyzes source code for vulnerabilities like injection flaws, insecure authentication, and unsafe dependencies, then explains each finding in plain language and suggests a fix. The goal is to bring AppSec-style review into the everyday development workflow, so security feedback arrives while the code is still being written rather than after it ships.
 
 ## 🌱 I’m currently learning
 
 - Cybersecurity
+- Offensive Security
 - Cloud Security
 - AI Security
-- AI implementations
+- Applied AI
 
 ## 📚 Education
 I hold a degree in Computer Science, a Coding bootcamp certificate from Flatiron School, and an undergrad in Business Administration. My academic journey has equipped me with a solid understanding of software engineering principles, and a business perspective. I am excited to apply this knowledge in real-world projects.
