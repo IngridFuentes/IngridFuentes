@@ -1,4 +1,4 @@
-# ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00FF9C&width=500&lines=Hi+there,+I'm+Ingrid+👋)
+# ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=A855F7&width=700&height=60&lines=Hi+there,+I'm+Ingrid+👋)
 
 I’m a software engineer and cybersecurity student building secure, practical applications across the full stack. I’m focused on the intersection of AI and security, from offensive research to AppSec, and I’m always looking for projects where I can build, break, and improve things.
 Outside of work, I’m VP of WiCyS Career Changers, where I support career changers in cybersecurity and host tech events for the community.
