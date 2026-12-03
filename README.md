@@ -3,7 +3,8 @@
 I’m a software engineer and cybersecurity student building secure, practical applications across the full stack. I’m focused on the intersection of AI and security, from offensive research to AppSec, and I’m always looking for projects where I can build, break, and improve things.
 Outside of work, I’m VP of WiCyS Career Changers, where I support career changers in cybersecurity and host tech events for the community.
 
-## 🔧 Technologies & Tools
+## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🔧+Technologies+%26+Tools)
+
 - Languages: JavaScript, TypeScript, Python
 - Frontend: React, Next.js, HTML, CSS
 - Backend: Node.js, Express
