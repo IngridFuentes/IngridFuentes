@@ -35,7 +35,7 @@ Outside of work, I’m VP of WiCyS Career Changers, where I support career chang
 
 ## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🔭+I'm+currently+building)
 
-ZeroFlow
+ZeroFlaw
 
 A security-focused AI agent that reviews code. It analyzes source code for vulnerabilities like injection flaws, insecure authentication, and unsafe dependencies, then explains each finding in plain language and suggests a fix. The goal is to bring AppSec-style review into the everyday development workflow, so security feedback arrives while the code is still being written rather than after it ships.
 
