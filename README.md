@@ -6,23 +6,29 @@ Outside of work, I’m VP of WiCyS Career Changers, where I support career chang
 ## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🔧+Technologies+%26+Tools)
 
 **Languages**<br>
+
 ![Languages](https://skillicons.dev/icons?i=js,ts,python&theme=dark)
 
 **Frontend**<br>
+
 ![Frontend](https://skillicons.dev/icons?i=react,nextjs,html,css&theme=dark)
 
 **Backend**<br>
+
 ![Backend](https://skillicons.dev/icons?i=nodejs,express&theme=dark)
 
 **Database & Cloud**<br>
+
 ![Database and Cloud](https://skillicons.dev/icons?i=postgres,supabase,firebase,gcp&theme=dark)
 
-**Tools & Practices**<br>
+**Tools**<br>
+
 ![Tools](https://skillicons.dev/icons?i=git,docker,vercel&theme=dark)
 ![Cloud Armor](https://img.shields.io/badge/Cloud_Armor-A855F7?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![reCAPTCHA Enterprise](https://img.shields.io/badge/reCAPTCHA_Enterprise-A855F7?style=for-the-badge&logo=google&logoColor=white)
 
 **Security**<br>
+
 ![Kali](https://skillicons.dev/icons?i=kali&theme=dark)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-A855F7?style=for-the-badge&logo=burpsuite&logoColor=white)
 ![Pentesting](https://img.shields.io/badge/Penetration_Testing-A855F7?style=for-the-badge)
