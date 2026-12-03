@@ -1,6 +1,6 @@
 # ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=A855F7&width=700&height=60&lines=Hi+there,+I'm+Ingrid+👋;Hola,+soy+Ingrid+👋)
 
-I’m a software engineer and cybersecurity student building secure, practical applications across the full stack. I’m focused on the intersection of AI and security, from offensive research to AppSec, and I’m always looking for projects where I can build, break, and improve things.
+I’m a software engineer and cybersecurity student building secure, practical applications across the full stack. I’m focused on the intersection of AI and security, from offensive to AppSec, and I’m always looking for projects where I can build, break, and improve things.
 Outside of work, I’m VP of WiCyS Career Changers, where I support career changers in cybersecurity and host tech events for the community.
 
 ## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🔧+Technologies+%26+Tools)
@@ -35,7 +35,11 @@ Outside of work, I’m VP of WiCyS Career Changers, where I support career chang
 
 ## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🔭+I'm+currently+building)
 
-ZeroFlaw
+AI Agents
+
+<img width="550" height="122" alt="Screenshot 2026-11-15 at 4 24 53 PM" src="https://github.com/user-attachments/assets/d1923ede-0e2b-4147-8d7b-b5611e23531a" />
+
+
 
 A security-focused AI agent that reviews code. It analyzes source code for vulnerabilities like injection flaws, insecure authentication, and unsafe dependencies, then explains each finding in plain language and suggests a fix. The goal is to bring AppSec-style review into the everyday development workflow, so security feedback arrives while the code is still being written rather than after it ships.
 
