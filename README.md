@@ -12,10 +12,11 @@ Outside of work, I’m VP of WiCyS Career Changers, where I support career chang
 - Tools & Practices: Git, RESTful APIs, Vercel, Docker, Cloud Armor, reCAPTCHA Enterprise
 - Security: Burp Suite, Kali Linux, penetration testing
 
-## 🔭 I’m currently building 
+## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🔭+I'm+currently+building)
 A security-focused AI agent that reviews code. It analyzes source code for vulnerabilities like injection flaws, insecure authentication, and unsafe dependencies, then explains each finding in plain language and suggests a fix. The goal is to bring AppSec-style review into the everyday development workflow, so security feedback arrives while the code is still being written rather than after it ships.
 
-## 🌱 I’m currently learning
+## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🌱+I'm+currently+learning)
+
 
 - Cybersecurity
 - Offensive Security
@@ -23,13 +24,14 @@ A security-focused AI agent that reviews code. It analyzes source code for vulne
 - AI Security
 - Applied AI
 
-## 📚 Education
+## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=📚+Education)
+
 I hold a degree in Computer Science, a Coding bootcamp certificate from Flatiron School, and an undergrad in Business Administration. My academic journey has equipped me with a solid understanding of software engineering principles, and a business perspective. I am excited to apply this knowledge in real-world projects.
 
-## 💬 Let's Connect
+## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=💬+Let's+Connect)
 I'm always open to connecting with fellow developers, tech enthusiasts, and industry professionals. Feel free to reach out to me via [![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/ingrid-fuentesm/)
 
-## 🤝 Open to Collaboration
+## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🤝+Open+to+Collaboration)
 I'm actively seeking opportunities to collaborate on interesting projects. Whether you have a project idea, looking for a teammate, or want to discuss technology, feel free to get in touch!
 
 <!--
