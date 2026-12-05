@@ -41,6 +41,7 @@ AI Agents
 
 
 
+
 A security-focused AI agent that reviews code. It analyzes source code for vulnerabilities like injection flaws, insecure authentication, and unsafe dependencies, then explains each finding in plain language and suggests a fix. The goal is to bring AppSec-style review into the everyday development workflow, so security feedback arrives while the code is still being written rather than after it ships.
 
 ## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🌱+I'm+currently+learning)
@@ -60,6 +61,7 @@ I hold a degree in Computer Science, a Coding bootcamp certificate from Flatiron
 I'm always open to connecting with fellow developers, tech enthusiasts, and industry professionals. Feel free to reach out to me via [![Linkedin](https://i.stack.imgur.com/gVE0j.png) LinkedIn](https://www.linkedin.com/in/ingrid-fuentesm/)
 
 ## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&width=500&height=45&repeat=false&lines=🤝+Open+to+Collaboration)
+
 I'm actively seeking opportunities to collaborate on interesting projects. Whether you have a project idea, looking for a teammate, or want to discuss technology, feel free to get in touch!
 
 <!--
